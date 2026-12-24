@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nsmbwonline.app",
+      "sha256_cert_fingerprints": [
+        "49:BF:83:16:17:31:55:87:E0:C2:5C:3F:7E:F8:20:7A:4A:37:49:99:CB:4C:0F:BE:62:1B:AB:DA:88:57:73:F9"
+      ]
+    }
+  }
+]
